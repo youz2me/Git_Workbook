@@ -48,3 +48,11 @@ commit을 통해 파일의 변경 사항을 기록하는 곳을 Local Repository
 
 2. 내 작업을 메인 브랜치에 반영할 때는? Pull Request 올리기
 - git log : 커밋 해시와 함께 커밋 일시, 생성한 사람을 보여준다.
+
+## Week1 Oasis 과제
+이번 주차에서는 Git의 기본 개념과 사용법을 학습했습니다.
+- Git의 정의와 특징
+- 파일 관리 방법 (Working Directory, Staging Area, Local Repository)
+- Branch 개념과 사용법
+- 커밋 기록 확인 방법
+- Issue와 Pull Request 사용법
